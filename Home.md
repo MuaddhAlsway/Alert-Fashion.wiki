@@ -6,12 +6,12 @@
 📄 Code: Part 1 – Menu Toggle and Close
 
 
-## 💡 Explanation
-### What is happening?
+- 💡 Explanation
+-  What is happening?
 
-### How does it work?
+- How does it work?
 
-### Why use if(navToggle) and if(navClose)?
+- Why use if(navToggle) and if(navClose)?
 
    
 #### 📄 Code: Part 2 – Scroll Up Button
